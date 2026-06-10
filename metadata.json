@@ -1,0 +1,6 @@
+{
+  "name": "انبارداری آهن",
+  "description": "سیستم پیشرفته مدیریت انبارداری و محاسبه وزن آهن‌آلات برای شرکت‌های آهن‌فروشی با محاسبات وزن و ثبت تراکنش‌ها",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
